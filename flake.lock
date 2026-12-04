@@ -320,11 +320,11 @@
     "vercel-ai": {
       "flake": false,
       "locked": {
-        "lastModified": 1793854285,
-        "narHash": "sha256-Qlqgrd2XYANr9/0Yq+l7ypgNqKMVLVMGXSd5nixClPs=",
+        "lastModified": 1796243328,
+        "narHash": "sha256-XN9EhSnTqWyvfhq2ZKgZbmCIUrxhgHMeqPCMvrkI9QY=",
         "owner": "vercel",
         "repo": "ai",
-        "rev": "8e8033a73dd471f221810ade3c7a355b78cf4d8b",
+        "rev": "ee6bb4ffed37683f34eb7339508a1bd5cd4fa8c2",
         "type": "github"
       },
       "original": {
