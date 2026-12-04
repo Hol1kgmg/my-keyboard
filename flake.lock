@@ -10,11 +10,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1793515141,
-        "narHash": "sha256-Lo+j5mRwQd2x3oWwws8QFIvVF9nMmjpWCxH3yqGjbug=",
+        "lastModified": 1796108196,
+        "narHash": "sha256-QcA252DcUQ3ppRfvQCxcEqo54AjEYSxC2q9bqPoQSKU=",
         "owner": "Hol1kgmg",
         "repo": "agent-rules-nix",
-        "rev": "c7782a636540a0b6045c9c20632bac56b0ae65c9",
+        "rev": "1e669472edcd59fd27788a3337ff5359745be512",
         "type": "github"
       },
       "original": {
